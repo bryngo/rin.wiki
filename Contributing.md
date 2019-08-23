@@ -1,37 +1,37 @@
 # Contributing Pre-Requisites
 
-Before you're able to make any contributions to our website, let's make sure you have your environment set up. 
+Before you're able to make any contributions to our website, let's make sure you have your environment set up.
 
-1) Clone source code onto your machine in a directory of your choice 
+1) Clone source code onto your machine in a directory of your choice
 
 ```
-git clone https://github.com/DavisCSClub/WebsiteRevamp.git
+git clone https://github.com/bryngo/rin.git
 ```
 
 2) For all commands, unless otherwise stated, we will assume you are working in the root directory of your project. That is, after cloning, you run
 
 ```
-cd WebsiteRevamp
+cd rin
 ```
 
 # Picking Up Issues
-**Any and all changes to the code base will require an issue to be linked**, no matter how small. Bug fixes should be associated with an issue, feature additions should be associated with an issue, etc etc. 
+**Any and all changes to the code base will require an issue to be linked**, no matter how small. Bug fixes should be associated with an issue, feature additions should be associated with an issue, etc etc.
 
 When you pick up an issue, follow these steps to properly bring it to production:
 
-1) If you are not assigned to the issue already, go ahead and assign yourself. You can find a list of open issues [here](https://github.com/DavisCSClub/WebsiteRevamp/issues). 
+1) If you are not assigned to the issue already, go ahead and assign yourself. You can find a list of open issues [here](https://github.com/bryngo/rin/issues).
 
-2) From the project root, create a new branch off of master with proper naming convention `{GITHUB-USERNAME}-{ISSUE-NUMBER}-{ShortDescription}`. 
+2) From the project root, create a new branch off of master with proper naming convention `{GITHUB-USERNAME}-{ISSUE-NUMBER}-{ShortDescription}`.
 - `GITHUB-USERNAME` is your GitHub username
-- `ISSUE-NUMBER` can be found from the [issues page](https://github.com/DavisCSClub/WebsiteRevamp/issues), and 
-- `ShortDescription` is a short description of the issue in camel casing. 
+- `ISSUE-NUMBER` can be found from the [issues page](https://github.com/bryngo/rin/issues), and
+- `ShortDescription` is a short description of the issue in camel casing.
 
-- To check your current branch you can run 
+- To check your current branch you can run
 
 ```
 git branch -a
 ```
-You should see a `*` next to the current branch you're on. If you're not on master, check it out and make sure it's up to date. 
+You should see a `*` next to the current branch you're on. If you're not on master, check it out and make sure it's up to date.
 ```
 git checkout master
 git pull
@@ -40,13 +40,13 @@ git pull
 ```
 git checkout -b {GITHUB-USERNAME}-{ISSUE-NUMBER}-{ShortDescription}
 ```
-If my github username is `bryngo` and I'm picking up issue `#4` that removed an item from a navigation bar, I would run 
+If my github username is `bryngo` and I'm picking up issue `#4` that removed an item from a navigation bar, I would run
 ```
 git checkout -b bryngo-4-NavBarFix
 ```
 3) Make your changes! This step implies testing / QA. QA processes/testing have yet to be determined at the time of writing this. It is assumed that the individual working on the issue has enough knowledge to thoroughly test their changes.
 
-4) When you're done with your changes, push your changes upstream. 
+4) When you're done with your changes, push your changes upstream.
 
 Make sure you are on your working branch at this point. To extend the earlier example, I would run `git branch -a` and make sure it tells me I am on branch `bryngo-4-NavBarFix`. Then run
 
@@ -63,7 +63,7 @@ git push -u origin bryngo-4-NavBarFix
 - To merge your changes into dev, make sure you are first on the develop branch, and it's up to date.
 
 ```
-git checkout develop
+git checkout dev
 git pull
 ```
 - merge your changes and then push upstream
@@ -94,14 +94,13 @@ git merge --no-ff {GITHUB-USERNAME}-{ISSUE-NUMBER}-{ShortDescription}
 git push
 ```
 
-7) Done! Your changes should reflect on our [production site](https://daviscsclub.org)! We use heroku to run our builds (which are triggered by pushes to production). Please contact any of the officers/members of this tech team for any further questions. Happy coding!
-
+7) Done! Your changes should be up now.
 
 **TL;DR**
 1) Assign yourself an issue.
 2) Branch off with the `{GITHUB-USERNAME}-{ISSUE-NUMBER}-{ShortDescription}` naming convention.
-3) Do your changes and QA / test. 
+3) Do your changes and QA / test.
 4) Push your branch upstream.
 5) Merge + push your branch into dev.
 6) Merge + push your branch into prod.
-7) Results. Heroku is our host, auto builds on changes to master branch. 
+7) Results. Heroku is our host, auto builds on changes to master branch.
