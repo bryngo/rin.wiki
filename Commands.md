@@ -4,67 +4,67 @@
 ## play
 Play music from Youtube
 
-`**Usage:** [p]play {YOUTUBE-URL}`
+` [p]play {YOUTUBE-URL}`
 
 ## pause
 Pause current selection
 
-`**Usage:** [p]pause`
+` [p]pause`
 
 ## resume
 Resume playing music
 
-`**Usage:** [p]resume`
+` [p]resume`
 
 # Gaming
 ## playtime
 Gives small summary of game playtime for specified mentioned user
 
-`**Usage:** [p]playtime {@user}`
+` [p]playtime {@user}`
 
 # Misc
 ## ping
 Test basic bot functionality
 
-`**Usage:** [p]ping`
+` [p]ping`
 
 ## prefix
 Tells you Rin's prefix for your server
 
-`**Usage:** [p]prefix`
+` [p]prefix`
 
 ## setprefix
 Sets Rin's prefix for your server
 
-`**Usage:** [p]setprefix {NEW-PREFIX}`
+` [p]setprefix {NEW-PREFIX}`
 
 ## settext
 Set a default text channel for Rin to fallback on
 
-`**Usage:** [p]settext {TEXT-CHANNEL}`
+` [p]settext {TEXT-CHANNEL}`
 
 ## text
 Tells you Rin's default text channel for your server
 
-`**Usage:** [p]text`
+` [p]text`
 
 ## setvoice
 Set a default voice channel for Rin to fallback on
 
-`**Usage:** [p]setvoice {VOICE-CHANNEL}`
+` [p]setvoice {VOICE-CHANNEL}`
 
 ## voice
 Tells you Rin's default voice channel for your server
 
-`**Usage:** [p]voice`
+` [p]voice`
 
 ## setwelcome
 Set a text channel to serve as the welcome channel for Rin to message in
 
-`**Usage:** [p]setwelcome {TEXT-CHANNEL}
+` [p]setwelcome {TEXT-CHANNEL}
 `
 ## speech
 Enables or disables voice recognition
 
-`**Usage:** [p]speech {TRUE || FALSE}
+` [p]speech {TRUE || FALSE}
 `
